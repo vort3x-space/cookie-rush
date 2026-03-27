@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: faa11ec82e9746928e211e7f096812ca, type: 3}
+  m_Name: Settings
+  m_EditorClassIdentifier: 
+  gameAnalyticsIosGameKey: f98a1d90138cc04a3a374393d20b454a
+  gameAnalyticsIosSecretKey: 5288fd19f2e611c69f078b71f5a106ea7500c1b1
+  gameAnalyticsAndroidGameKey: 424d118896341a7ef1b0dc23619b19c8
+  gameAnalyticsAndroidSecretKey: 2765b4935ad945c251d1265c85b56de17758d233
+  facebookAppId: 630087723387628
+  facebookClientToken: 49d5d9968383dc7da98ad566100218f6
+  adjustIOSToken: ntn7eb723vuo
+  adjustAndroidToken: zicwxbc67im8
+  EditorIdfa: 0288714b-8f9a-4af1-ab39-59d73a14e53a
+  UseRemoteConfig: 0
+  UseVoodooAnalytics: 1
+  companyName: gogames.com.tr
+  privacyPolicyURL: https://gogames.com.tr/privacy.html
+  developerContactEmail: gogamesglobal@gmail.com
